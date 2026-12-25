@@ -162,7 +162,7 @@ window.OLIVE_CONFIG = {
     "names": "Shridul & Rakshak"
   },
   "music": {
-    "src": "./assets/audio/music.mp3",
+    "src": "./assets/audio/music.mp3?v=2",
     "playAria": "Play background music",
     "pauseAria": "Pause background music"
   }
