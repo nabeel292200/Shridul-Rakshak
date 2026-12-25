@@ -85,7 +85,7 @@ window.OLIVE_CONFIG = {
         "address": "H.No. 47, Main Chowk, Janipur, Jammu",
         "start": "2027-01-15T17:00:00+05:30",
         "end": "2027-01-15T19:00:00+05:30",
-        "mapUrl": "https://www.google.com/maps/search/?api=1&query=Main%20Chowk%2C%20Janipur%2C%20Jammu",
+        "mapUrl": "https://www.google.com/maps/search/?api=1&query=Main%20Chowk%2C%20Bhawani%20Nagar%2C%20Janipur%2C%20Jammu",
         "note": "An evening of prayers and blessings."
       },
       {
@@ -109,7 +109,7 @@ window.OLIVE_CONFIG = {
         "address": "H.No. 47, Main Chowk, Janipur, Jammu",
         "start": "2027-01-18T10:00:00+05:30",
         "end": "2027-01-18T13:00:00+05:30",
-        "mapUrl": "https://www.google.com/maps/search/?api=1&query=Main%20Chowk%2C%20Janipur%2C%20Jammu",
+        "mapUrl": "https://www.google.com/maps/search/?api=1&query=Main%20Chowk%2C%20Bhawani%20Nagar%2C%20Janipur%2C%20Jammu",
         "note": "The traditional Saant ceremony."
       },
       {
@@ -124,6 +124,16 @@ window.OLIVE_CONFIG = {
         "mapUrl": "https://www.google.com/maps/search/?api=1&query=Kingsville%20Banquet%20and%20Resort%2C%20Trikuta%20Nagar%20Extension%2C%20Jammu",
         "note": "The wedding ceremony, followed by dinner."
       }
+    ]
+  },
+  "contact": {
+    "eyebrow": "For any assistance",
+    "heading": "Contact Us",
+    "callLabel": "Call",
+    "whatsappLabel": "WhatsApp",
+    "people": [
+      { "name": "Karun Gupta", "phone": "9797319988" },
+      { "name": "Pawan Kumar Gupta", "phone": "9419183155" }
     ]
   },
   "rsvp": {

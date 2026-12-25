@@ -10,7 +10,11 @@
   box.className = 'cover-names';
   box.setAttribute('aria-hidden', 'true');
   const line = (cls, text) => { const s = document.createElement('span'); s.className = cls; s.textContent = text; return s; };
-  box.append(line('cn-name', names[0]), line('cn-amp', '&'), line('cn-name', names[1]));
+  const ganesh = document.createElement('img');
+  ganesh.className = 'cn-ganesh'; ganesh.src = 'assets/images/ganesh.svg'; ganesh.alt = '';
+  const shri = line('cn-shri', '॥ श्री गणेशाय नमः ॥');
+  shri.lang = 'sa';
+  box.append(ganesh, shri, line('cn-name', names[0]), line('cn-amp', '&'), line('cn-name', names[1]));
   stage.appendChild(box);
 
   // The card is fully open from about 3.6 s into the film.
