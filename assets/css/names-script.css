@@ -1,0 +1,16 @@
+/* The couple's names in a flowing italic script (Great Vibes); the "&" keeps its gold serif italic. */
+@font-face { font-family: "Great Vibes"; src: url(../fonts/great-vibes.woff2) format("woff2"); font-weight: 400; font-display: swap; }
+:root { --script: "Great Vibes", "Cormorant", Georgia, cursive; }
+
+/* First page */
+.names span:not(.amp) { font: 400 clamp(3rem, min(15.5vw, 10svh), 4.3rem)/1.08 var(--script); letter-spacing: 0; }
+.names .amp { line-height: 1; margin: .05em 0 .1em; }
+
+/* Opening card */
+.cover-names .cn-name { font: 400 19.5cqw/1.08 var(--script); letter-spacing: 0; }
+
+/* Invitation wording */
+.inv .nm { font: 400 2.45rem/1.22 var(--script); letter-spacing: 0; word-spacing: .22em; }
+
+/* Closing note */
+.closing .cn { font: 400 2.7rem/1.2 var(--script); letter-spacing: 0; word-spacing: .22em; }
