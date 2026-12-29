@@ -1,6 +1,6 @@
 # Shridul weds Rakshak
 
-Zetron Tech wedding invitation (Olive Seal design). Live: https://shridul-weds-rakshak.pages.dev/
+Zetron Tech wedding invitation (Olive Seal design). Live: https://shridul-rakshak.pages.dev/
 
 This is a static website: there is no build step. Preview it with `npx serve .`
 

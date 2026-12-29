@@ -89,18 +89,6 @@ window.OLIVE_CONFIG = {
         "note": "An evening of prayers and blessings."
       },
       {
-        "label": "Mehandi",
-        "day": "Saturday",
-        "date": "16 January 2027",
-        "time": "8:00 PM onwards",
-        "venue": "KC Residency",
-        "address": "Residency Road, Jammu",
-        "start": "2027-01-16T20:00:00+05:30",
-        "end": "2027-01-16T23:30:00+05:30",
-        "mapUrl": "https://www.google.com/maps/search/?api=1&query=KC%20Residency%2C%20Residency%20Road%2C%20Jammu",
-        "note": "An evening of mehandi, music and dancing."
-      },
-      {
         "label": "Saant",
         "day": "Monday",
         "date": "18 January 2027",
